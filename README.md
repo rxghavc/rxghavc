@@ -1,31 +1,35 @@
-# 💫 About Me:
-🔭 I’m currently building SaaS‑style digital tools across modern web stacks, layering in LLM and agentic‑AI integrations.<br><br>
-🤝 I’m keen to work on scaling systems, observability, and tightening delivery workflows (CI/CD, containerisation, cloud infra).<br><br>
-🌱 I’m currently going deep on AI/ML (LLMs, multi‑agent systems), cloud platforms (AWS/GCP), and systems/DSA for technical interviews.<br><br>
-💬 Always up for hackathons, dev meetups, and building weird prototypes with other builders!<br><br>
-⚡ Fun fact: I once taught kids to code with JavaScript and Scratch while also working on AR/VR projects at Fujitsu!<br>
+<a href="https://raghavc.dev"><img src="./assets/header.svg" width="100%" alt="Raghav Commandur, software engineer at Holiday Extras and computer science student at Surrey. Now: agentic AI, cloud, DSA."></a>
 
-<br>
+<h3 align="center"><code>// Things I've Built</code></h3>
 
-<p align="center">
-  <samp>[────────── check out my cool dev stuff below while I leetcodemaxx... ──────────]</samp>
+<p>
+  <a href="https://lunarsky.select/"><img src="./assets/lunarium.svg" width="49%" alt="Lunarium: first-person view of lunar landing sites. NASA Space Apps 2026, Best Mission Concept."></a>
+  <a href="https://github.com/rxghavc/QA-ReAct-Local-Agent"><img src="./assets/qa-agent.svg" width="49%" alt="Local QA Agent: tests websites from a plain-English task, on-device."></a>
+  <a href="https://github.com/halvi-123/IBM-Z"><img src="./assets/qubit.svg" width="49%" alt="Qubit: river flood warnings up to 24 hours ahead. IBM Z Datathon 2026."></a>
+  <a href="https://github.com/Alchemy06/FloorSense"><img src="./assets/floorsense.svg" width="49%" alt="FloorSense: home security reports from floor plans. SotonHack 2026, Best Use of MongoDB Atlas."></a>
 </p>
 
-### Main Skills
-[![Main Skills](https://skillicons.dev/icons?i=py,js,ts,html,css,react,tailwind,nextjs,nodejs,express,django,mongodb,mysql,supabase,firebase,git,github,gitlab,docker,vercel,androidstudio,figma,notion)](https://skillicons.dev)
+<h3 align="center"><code>// Main Skills</code></h3>
 
-### Learning
-[![Learning](https://skillicons.dev/icons?i=aws,azure,gcp,java,spring,kubernetes)](https://skillicons.dev)
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,tailwind,nextjs,nodejs,express,django,mongodb,mysql,supabase,firebase,git,github,gitlab,docker,vercel,androidstudio,figma,notion&perline=12" alt="Main Skills"></a>
+</p>
 
-### Connect with me!
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/raghavcommandur)
-[![X](https://skillicons.dev/icons?i=twitter)](https://x.com/rxghavccodes)
-[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/rxghavc)
+<h3 align="center"><code>// Learning</code></h3>
 
-### Employer?
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=aws,azure,gcp,java,spring,kubernetes" alt="Learning"></a>
+</p>
+
+<h3 align="center"><code>// Connect with Me</code></h3>
+
+<p align="center">
+  <a href="https://linkedin.com/in/raghavcommandur"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
+  <a href="https://x.com/rxghavccodes"><img src="https://skillicons.dev/icons?i=twitter" alt="X"></a>
+  <a href="mailto:r.commandur@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email"></a>
+</p>
+
+<h3 align="center"><code>// Employer?</code></h3>
+
 > [!IMPORTANT]
-> <a href="https://raghavc.dev/cv" download>View my resume!</a>
-
-<p align="center">
-  <samp>[────────── while you're here... <a href="https://raghavc.dev">my portfolio</a>!! ──────────]</samp>
-</p>
+> <a href="https://raghavc.dev/cv">View my resume</a>

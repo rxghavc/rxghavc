@@ -1,4 +1,4 @@
-<a href="https://raghavc.dev"><img src="./assets/header.svg" width="100%" alt="Raghav Commandur, software engineer at Holiday Extras and computer science student at Surrey. Now: agentic AI, cloud, DSA."></a>
+<a href="https://raghavc.dev"><img src="./assets/header.svg" width="100%" alt="Raghav Commandur, software engineer at Holiday Extras and computer science student at Surrey. Now: agentic AI, cloud, full-stack."></a>
 
 <h3 align="center"><code>// Things I've Built</code></h3>
 
@@ -9,27 +9,25 @@
   <a href="https://github.com/Alchemy06/FloorSense"><img src="./assets/floorsense.svg" width="49%" alt="FloorSense: home security reports from floor plans. SotonHack 2026, Best Use of MongoDB Atlas."></a>
 </p>
 
-<h3 align="center"><code>// Main Skills</code></h3>
-
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,tailwind,nextjs,nodejs,express,django,mongodb,mysql,supabase,firebase,git,github,gitlab,docker,vercel,androidstudio,figma,notion&perline=12" alt="Main Skills"></a>
+  <samp>[────────── check out my cool dev stuff below while I leetcodemaxx... ──────────]</samp>
 </p>
 
-<h3 align="center"><code>// Learning</code></h3>
+### Main Skills
+[![Main Skills](https://skillicons.dev/icons?i=py,js,ts,html,css,react,tailwind,nextjs,nodejs,express,django,mongodb,mysql,supabase,firebase,git,github,gitlab,docker,vercel,androidstudio,figma,notion)](https://skillicons.dev)
 
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=aws,azure,gcp,java,spring,kubernetes" alt="Learning"></a>
-</p>
+### Learning
+[![Learning](https://skillicons.dev/icons?i=aws,azure,gcp,java,spring,kubernetes)](https://skillicons.dev)
 
-<h3 align="center"><code>// Connect with Me</code></h3>
+### Connect with me!
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/raghavcommandur)
+[![X](https://skillicons.dev/icons?i=twitter)](https://x.com/rxghavccodes)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/rxghavc)
 
-<p align="center">
-  <a href="https://linkedin.com/in/raghavcommandur"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
-  <a href="https://x.com/rxghavccodes"><img src="https://skillicons.dev/icons?i=twitter" alt="X"></a>
-  <a href="mailto:r.commandur@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email"></a>
-</p>
-
-<h3 align="center"><code>// Employer?</code></h3>
-
+### Employer?
 > [!IMPORTANT]
-> <a href="https://raghavc.dev/cv">View my resume</a>
+> <a href="https://raghavc.dev/cv" download>View my resume!</a>
+
+<p align="center">
+  <samp>[────────── while you're here... <a href="https://raghavc.dev">my portfolio</a>!! ──────────]</samp>
+</p>
